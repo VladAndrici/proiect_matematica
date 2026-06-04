@@ -7,3 +7,4 @@ def scadere ():
     return d
 rezultat = scadere()
 print(f"Mesaj de pe branchul MAIN:", rezultat)
+print(f"Mesaj de pe branchul SCADERE", rezultat)
