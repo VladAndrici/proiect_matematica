@@ -1,7 +1,7 @@
 a = 10
 b = 5
 c = a + b
-print(f"Suma numerelor {a} + {b} este {c}")
+print(f"Calculator: {a} + {b} este {c}")
 def scadere ():
     d = a - b
     return d
