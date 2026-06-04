@@ -6,4 +6,4 @@ def scadere ():
     d = a - b
     return d
 rezultat = scadere()
-print(f"Diferenta dintre '{a}'si '{b}' este", rezultat)
+print(f"Mesaj de pe branchul SCADERE", rezultat)
